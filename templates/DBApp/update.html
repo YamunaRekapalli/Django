@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+
+{% block main %}
+<form action="" method="POST">
+    {% csrf_token %}
+
+    <label>
+        Employee no
+        <input type="text" value="{{ employee.empno }}" name="eno">
+    </label><br><br>
+
+    <label>
+        Employee Name
+        <input type="text" value="{{ employee.empname }}" name="ename">
+    </label><br><br>
+
+    <label>
+        Employee salary
+        <input type="text" value="{{ employee.salary }}" name="esal">
+    </label><br><br>
+
+    <input type="submit" value="update">
+</form>
+{% endblock %}
